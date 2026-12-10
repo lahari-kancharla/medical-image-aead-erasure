@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+pillow
+cryptography
+scikit-image
+# pydicom (optional, for .dcm)
